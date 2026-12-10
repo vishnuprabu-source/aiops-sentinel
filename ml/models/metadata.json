@@ -1,0 +1,16 @@
+{
+  "features": [
+    "cpu_usage_pct",
+    "mem_delta_20s_mb",
+    "disk_write_kbps",
+    "disk_writes_iops",
+    "load_1m"
+  ],
+  "label_names": {
+    "0": "normal",
+    "1": "memory_leak",
+    "2": "ransomware"
+  },
+  "test_accuracy": 0.75,
+  "total_samples": 94
+}

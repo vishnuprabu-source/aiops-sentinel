@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+prometheus-client
+requests
+pandas
+scikit-learn
+xgboost
